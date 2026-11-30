@@ -2,357 +2,357 @@
  "chart_id": "global",
  "label": "Global top tracks",
  "source": "lastfm",
- "fetched_at": "2026-11-29T00:36:02+00:00",
+ "fetched_at": "2026-11-30T01:19:43+00:00",
  "tracks": [
   {
    "rank": 1,
    "title": "Nicole Kidman",
    "artist": "ADÉLA",
-   "listeners": 339765,
+   "listeners": 341220,
    "url": "https://www.last.fm/music/AD%C3%89LA/_/Nicole+Kidman"
   },
   {
    "rank": 2,
    "title": "the cure",
    "artist": "Olivia Rodrigo",
-   "listeners": 938418,
+   "listeners": 939340,
    "url": "https://www.last.fm/music/Olivia+Rodrigo/_/the+cure"
   },
   {
    "rank": 3,
    "title": "Ain't In LA",
    "artist": "ADÉLA",
-   "listeners": 340654,
+   "listeners": 341828,
    "url": "https://www.last.fm/music/AD%C3%89LA/_/Ain%27t+In+LA"
   },
   {
    "rank": 4,
    "title": "stupid song",
    "artist": "Olivia Rodrigo",
-   "listeners": 808605,
+   "listeners": 809420,
    "url": "https://www.last.fm/music/Olivia+Rodrigo/_/stupid+song"
   },
   {
    "rank": 5,
    "title": "Earrings",
    "artist": "Malcolm Todd",
-   "listeners": 1255157,
+   "listeners": 1255984,
    "url": "https://www.last.fm/music/Malcolm+Todd/_/Earrings"
   },
   {
    "rank": 6,
    "title": "Housewife",
    "artist": "Tate McRae",
-   "listeners": 157399,
+   "listeners": 158743,
    "url": "https://www.last.fm/music/Tate+McRae/_/Housewife"
   },
   {
    "rank": 7,
    "title": "brand new chanel$",
    "artist": "Slayyyter",
-   "listeners": 176058,
+   "listeners": 176954,
    "url": "https://www.last.fm/music/Slayyyter/_/brand+new+chanel$"
   },
   {
    "rank": 8,
    "title": "maggots for brains",
    "artist": "Olivia Rodrigo",
-   "listeners": 649836,
+   "listeners": 650323,
    "url": "https://www.last.fm/music/Olivia+Rodrigo/_/maggots+for+brains"
   },
   {
    "rank": 9,
    "title": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
    "artist": "Justice",
-   "listeners": 88651,
+   "listeners": 91868,
    "url": "https://www.last.fm/music/Justice/_/Flower+In+A+Hurricane+(feat.+Tame+Impala,+SZA,+King+Gizzard+&+the+Lizard+Wizard)+%5BFrom+GTAVI:+Original+Score%5D"
   },
   {
    "rank": 10,
    "title": "505",
    "artist": "Arctic Monkeys",
-   "listeners": 3216987,
+   "listeners": 3217850,
    "url": "https://www.last.fm/music/Arctic+Monkeys/_/505"
   },
   {
    "rank": 11,
-   "title": "drop dead",
+   "title": "expectations (feat. Chappell Roan)",
    "artist": "Olivia Rodrigo",
-   "listeners": 966311,
-   "url": "https://www.last.fm/music/Olivia+Rodrigo/_/drop+dead"
+   "listeners": 208847,
+   "url": "https://www.last.fm/music/Olivia+Rodrigo/_/expectations+(feat.+Chappell+Roan)"
   },
   {
    "rank": 12,
-   "title": "expectations (feat. Chappell Roan)",
+   "title": "drop dead",
    "artist": "Olivia Rodrigo",
-   "listeners": 208000,
-   "url": "https://www.last.fm/music/Olivia+Rodrigo/_/expectations+(feat.+Chappell+Roan)"
+   "listeners": 966788,
+   "url": "https://www.last.fm/music/Olivia+Rodrigo/_/drop+dead"
   },
   {
    "rank": 13,
    "title": "Creep",
    "artist": "Radiohead",
-   "listeners": 4282124,
+   "listeners": 4282970,
    "url": "https://www.last.fm/music/Radiohead/_/Creep"
   },
   {
    "rank": 14,
    "title": "Melatonin",
    "artist": "Tinashe",
-   "listeners": 154989,
+   "listeners": 155746,
    "url": "https://www.last.fm/music/Tinashe/_/Melatonin"
   },
   {
    "rank": 15,
    "title": "expectations",
    "artist": "Olivia Rodrigo",
-   "listeners": 650296,
+   "listeners": 650887,
    "url": "https://www.last.fm/music/Olivia+Rodrigo/_/expectations"
   },
   {
    "rank": 16,
-   "title": "cigarette smoke",
-   "artist": "Olivia Rodrigo",
-   "listeners": 533861,
-   "url": "https://www.last.fm/music/Olivia+Rodrigo/_/cigarette+smoke"
+   "title": "Stateside + Zara Larsson",
+   "artist": "PinkPantheress",
+   "listeners": 1489057,
+   "url": "https://www.last.fm/music/PinkPantheress/_/Stateside+%252B+Zara+Larsson"
   },
   {
    "rank": 17,
-   "title": "Stateside + Zara Larsson",
-   "artist": "PinkPantheress",
-   "listeners": 1488459,
-   "url": "https://www.last.fm/music/PinkPantheress/_/Stateside+%252B+Zara+Larsson"
+   "title": "cigarette smoke",
+   "artist": "Olivia Rodrigo",
+   "listeners": 534580,
+   "url": "https://www.last.fm/music/Olivia+Rodrigo/_/cigarette+smoke"
   },
   {
    "rank": 18,
    "title": "My Moon My Man",
    "artist": "Feist",
-   "listeners": 1208089,
+   "listeners": 1209389,
    "url": "https://www.last.fm/music/Feist/_/My+Moon+My+Man"
   },
   {
    "rank": 19,
-   "title": "Crazy For You",
-   "artist": "Lana Del Rey",
-   "listeners": 52810,
-   "url": "https://www.last.fm/music/Lana+Del+Rey/_/Crazy+For+You"
+   "title": "Lover, You Should've Come Over",
+   "artist": "Jeff Buckley",
+   "listeners": 1803010,
+   "url": "https://www.last.fm/music/Jeff+Buckley/_/Lover,+You+Should%27ve+Come+Over"
   },
   {
    "rank": 20,
    "title": "D>E>A>T>H>M>E>T>A>L",
    "artist": "Panchiko",
-   "listeners": 1008492,
+   "listeners": 1009272,
    "url": "https://www.last.fm/music/Panchiko/_/D%3EE%3EA%3ET%3EH%3EM%3EE%3ET%3EA%3EL"
   },
   {
    "rank": 21,
-   "title": "Lover, You Should've Come Over",
-   "artist": "Jeff Buckley",
-   "listeners": 1802371,
-   "url": "https://www.last.fm/music/Jeff+Buckley/_/Lover,+You+Should%27ve+Come+Over"
-  },
-  {
-   "rank": 22,
    "title": "Duvet",
    "artist": "bôa",
-   "listeners": 2191720,
+   "listeners": 2192487,
    "url": "https://www.last.fm/music/b%C3%B4a/_/Duvet"
   },
   {
-   "rank": 23,
+   "rank": 22,
    "title": "Let Down",
    "artist": "Radiohead",
-   "listeners": 2688292,
+   "listeners": 2688960,
    "url": "https://www.last.fm/music/Radiohead/_/Let+Down"
+  },
+  {
+   "rank": 23,
+   "title": "Lovers Rock",
+   "artist": "TV Girl",
+   "listeners": 2352751,
+   "url": "https://www.last.fm/music/TV+Girl/_/Lovers+Rock"
   },
   {
    "rank": 24,
    "title": "Stop the Wedding!",
    "artist": "Ashe",
-   "listeners": 152287,
+   "listeners": 153677,
    "url": "https://www.last.fm/music/Ashe/_/Stop+the+Wedding%21"
   },
   {
    "rank": 25,
-   "title": "Lovers Rock",
-   "artist": "TV Girl",
-   "listeners": 2352054,
-   "url": "https://www.last.fm/music/TV+Girl/_/Lovers+Rock"
+   "title": "honeybee",
+   "artist": "Olivia Rodrigo",
+   "listeners": 711368,
+   "url": "https://www.last.fm/music/Olivia+Rodrigo/_/honeybee"
   },
   {
    "rank": 26,
-   "title": "honeybee",
-   "artist": "Olivia Rodrigo",
-   "listeners": 710737,
-   "url": "https://www.last.fm/music/Olivia+Rodrigo/_/honeybee"
+   "title": "hate that i made you love me",
+   "artist": "Ariana Grande",
+   "listeners": 822800,
+   "url": "https://www.last.fm/music/Ariana+Grande/_/hate+that+i+made+you+love+me"
   },
   {
    "rank": 27,
    "title": "Bags",
    "artist": "Clairo",
-   "listeners": 1707073,
+   "listeners": 1707585,
    "url": "https://www.last.fm/music/Clairo/_/Bags"
   },
   {
    "rank": 28,
-   "title": "hate that i made you love me",
-   "artist": "Ariana Grande",
-   "listeners": 822195,
-   "url": "https://www.last.fm/music/Ariana+Grande/_/hate+that+i+made+you+love+me"
-  },
-  {
-   "rank": 29,
-   "title": "AHH YEA",
-   "artist": "Playboi Carti",
-   "listeners": 47907,
-   "url": "https://www.last.fm/music/Playboi+Carti/_/AHH+YEA"
-  },
-  {
-   "rank": 30,
    "title": "Sweater Weather",
    "artist": "The Neighbourhood",
-   "listeners": 3157755,
+   "listeners": 3158523,
    "url": "https://www.last.fm/music/The+Neighbourhood/_/Sweater+Weather"
   },
   {
-   "rank": 31,
-   "title": "The Less I Know the Better",
-   "artist": "Tame Impala",
-   "listeners": 2958056,
-   "url": "https://www.last.fm/music/Tame+Impala/_/The+Less+I+Know+the+Better"
-  },
-  {
-   "rank": 32,
-   "title": "Loser",
-   "artist": "Tame Impala",
-   "listeners": 736539,
-   "url": "https://www.last.fm/music/Tame+Impala/_/Loser"
-  },
-  {
-   "rank": 33,
+   "rank": 29,
    "title": "nothing",
    "artist": "Steve Lacy",
-   "listeners": 202077,
+   "listeners": 203680,
    "url": "https://www.last.fm/music/Steve+Lacy/_/nothing"
   },
   {
-   "rank": 34,
+   "rank": 30,
+   "title": "Loser",
+   "artist": "Tame Impala",
+   "listeners": 737494,
+   "url": "https://www.last.fm/music/Tame+Impala/_/Loser"
+  },
+  {
+   "rank": 31,
    "title": "Mr. Brightside",
    "artist": "The Killers",
-   "listeners": 3869307,
+   "listeners": 3870064,
    "url": "https://www.last.fm/music/The+Killers/_/Mr.+Brightside"
   },
   {
-   "rank": 35,
+   "rank": 32,
+   "title": "The Less I Know the Better",
+   "artist": "Tame Impala",
+   "listeners": 2958651,
+   "url": "https://www.last.fm/music/Tame+Impala/_/The+Less+I+Know+the+Better"
+  },
+  {
+   "rank": 33,
    "title": "Do I Wanna Know?",
    "artist": "Arctic Monkeys",
-   "listeners": 3049465,
+   "listeners": 3050287,
    "url": "https://www.last.fm/music/Arctic+Monkeys/_/Do+I+Wanna+Know%3F"
   },
   {
-   "rank": 36,
+   "rank": 34,
+   "title": "Crazy For You",
+   "artist": "Lana Del Rey",
+   "listeners": 55541,
+   "url": "https://www.last.fm/music/Lana+Del+Rey/_/Crazy+For+You"
+  },
+  {
+   "rank": 35,
    "title": "hey boyyy",
    "artist": "Slayyyter",
-   "listeners": 90154,
+   "listeners": 91253,
    "url": "https://www.last.fm/music/Slayyyter/_/hey+boyyy"
   },
   {
-   "rank": 37,
+   "rank": 36,
    "title": "Oh Yeah?",
    "artist": "Steve Lacy",
-   "listeners": 338308,
+   "listeners": 339182,
    "url": "https://www.last.fm/music/Steve+Lacy/_/Oh+Yeah%3F"
+  },
+  {
+   "rank": 37,
+   "title": "Last Christmas",
+   "artist": "Wham!",
+   "listeners": 2137070,
+   "url": "https://www.last.fm/music/Wham%21/_/Last+Christmas"
   },
   {
    "rank": 38,
    "title": "No One Noticed",
    "artist": "The Marías",
-   "listeners": 1757347,
+   "listeners": 1757916,
    "url": "https://www.last.fm/music/The+Mar%C3%ADas/_/No+One+Noticed"
   },
   {
    "rank": 39,
    "title": "u + me = <3",
    "artist": "Olivia Rodrigo",
-   "listeners": 619447,
+   "listeners": 619846,
    "url": "https://www.last.fm/music/Olivia+Rodrigo/_/u+%252B+me+=+%3C3"
   },
   {
    "rank": 40,
    "title": "Fame Is a Gun",
    "artist": "Addison Rae",
-   "listeners": 1222012,
+   "listeners": 1222533,
    "url": "https://www.last.fm/music/Addison+Rae/_/Fame+Is+a+Gun"
   },
   {
    "rank": 41,
    "title": "Everlong",
    "artist": "Foo Fighters",
-   "listeners": 3278894,
+   "listeners": 3279731,
    "url": "https://www.last.fm/music/Foo+Fighters/_/Everlong"
   },
   {
    "rank": 42,
-   "title": "When the Sun Hits",
-   "artist": "Slowdive",
-   "listeners": 1699781,
-   "url": "https://www.last.fm/music/Slowdive/_/When+the+Sun+Hits"
+   "title": "No Surprises",
+   "artist": "Radiohead",
+   "listeners": 3508191,
+   "url": "https://www.last.fm/music/Radiohead/_/No+Surprises"
   },
   {
    "rank": 43,
    "title": "Sienna",
    "artist": "The Marías",
-   "listeners": 1353321,
+   "listeners": 1353841,
    "url": "https://www.last.fm/music/The+Mar%C3%ADas/_/Sienna"
   },
   {
    "rank": 44,
-   "title": "purple",
-   "artist": "Olivia Rodrigo",
-   "listeners": 561018,
-   "url": "https://www.last.fm/music/Olivia+Rodrigo/_/purple"
+   "title": "SLOW DANCING IN THE DARK",
+   "artist": "Joji",
+   "listeners": 2022583,
+   "url": "https://www.last.fm/music/Joji/_/SLOW+DANCING+IN+THE+DARK"
   },
   {
    "rank": 45,
-   "title": "Last Christmas",
-   "artist": "Wham!",
-   "listeners": 2135323,
-   "url": "https://www.last.fm/music/Wham%21/_/Last+Christmas"
+   "title": "purple",
+   "artist": "Olivia Rodrigo",
+   "listeners": 561514,
+   "url": "https://www.last.fm/music/Olivia+Rodrigo/_/purple"
   },
   {
    "rank": 46,
-   "title": "No Surprises",
-   "artist": "Radiohead",
-   "listeners": 3507536,
-   "url": "https://www.last.fm/music/Radiohead/_/No+Surprises"
+   "title": "When the Sun Hits",
+   "artist": "Slowdive",
+   "listeners": 1700327,
+   "url": "https://www.last.fm/music/Slowdive/_/When+the+Sun+Hits"
   },
   {
    "rank": 47,
    "title": "See You Again (feat. Kali Uchis)",
    "artist": "Tyler, The Creator",
-   "listeners": 2721087,
+   "listeners": 2721738,
    "url": "https://www.last.fm/music/Tyler,+The+Creator/_/See+You+Again+(feat.+Kali+Uchis)"
   },
   {
    "rank": 48,
    "title": "You're Under Arrest",
    "artist": "ILLIT",
-   "listeners": 69555,
+   "listeners": 71008,
    "url": "https://www.last.fm/music/ILLIT/_/You%27re+Under+Arrest"
   },
   {
    "rank": 49,
-   "title": "SLOW DANCING IN THE DARK",
-   "artist": "Joji",
-   "listeners": 2021802,
-   "url": "https://www.last.fm/music/Joji/_/SLOW+DANCING+IN+THE+DARK"
+   "title": "LES",
+   "artist": "Childish Gambino",
+   "listeners": 1625979,
+   "url": "https://www.last.fm/music/Childish+Gambino/_/LES"
   },
   {
    "rank": 50,
-   "title": "No. 1 Party Anthem",
-   "artist": "Arctic Monkeys",
-   "listeners": 1780459,
-   "url": "https://www.last.fm/music/Arctic+Monkeys/_/No.+1+Party+Anthem"
+   "title": "AHH YEA",
+   "artist": "Playboi Carti",
+   "listeners": 49995,
+   "url": "https://www.last.fm/music/Playboi+Carti/_/AHH+YEA"
   }
  ]
 }
